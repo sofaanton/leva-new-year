@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f0e7">
+  <title>Соня и Лёва — команда в любой вселенной</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Соня и Лёва">
+        <span class="brand-mark">✦</span>
+        <span>СЕМЕЙНЫЕ <b>ИСТОРИИ</b></span>
+      </a>
+      <div class="edition"><span class="edition-dot"></span> НОВОГОДНЕЕ ПРИКЛЮЧЕНИЕ <span class="edition-year">№ 01</span></div>
+      <button class="round-button" id="fullscreen" title="На весь экран" aria-label="На весь экран">⛶</button>
+    </header>
+
+    <section class="intro-row" id="top">
+      <div>
+        <p class="eyebrow"><span>✳</span> ОДНА ИСТОРИЯ · ПЯТЬ МИРОВ</p>
+        <h1>Соня &amp; Лёва:<br><em>путешествие сквозь миры</em></h1>
+      </div>
+      <div class="intro-note"><span class="note-star">✦</span><p>Большие приключения<br>начинаются <b>дома.</b></p></div>
+    </section>
+
+    <section class="player-card" aria-label="Интерактивный мультфильм">
+      <div class="stage-wrap">
+        <div class="stage" id="stage" aria-live="polite">
+          <img class="scene-image" id="sceneImage" src="assets/01_home_room.png" alt="Соня и Лёва дома у новогодней ёлки">
+          <div class="scene-vignette"></div>
+          <div class="scene-topline"><span class="chapter-pill"><span class="chapter-index" id="chapter-index">01</span><span id="chapterTitle">Дома в Сарыколе</span></span><span class="year-stamp">ЗИМА · 2026</span></div>
+          <div class="scene-label" id="sceneLabel">САРЫКОЛЬ · ДОМ</div>
+          <div class="portal-flash" id="portalFlash"></div>
+          <div class="phone-overlay" id="phoneOverlay" aria-hidden="true">
+            <div class="phone-shell"><div class="phone-notch"></div><div class="chat-head"><span class="chat-avatar">С</span><span><b>Соня</b><small>всегда рядом ✨</small></span><span class="chat-menu">•••</span></div><div class="chat-body" id="chatBody"><div class="chat-date">31 декабря · Новый год</div></div><div class="chat-compose">＋ <span>Сообщение…</span> ♥</div></div>
+          </div>
+          <div class="final-card" id="finalCard"><span class="final-spark">✦</span><small>ЛУЧШАЯ КОМАНДА</small><strong>Соня &amp; Лёва</strong><span>в любой вселенной</span><div class="final-hearts">♡　✧　♡</div></div>
+          <canvas id="particles" aria-hidden="true"></canvas>
+          <div class="subtitle" id="subtitle" aria-live="assertive"><span class="speaker" id="speaker">ЛЁВА</span><span class="subtitle-text" id="subtitleText">Смотри, я почти достроил!</span></div>
+          <div class="play-hint" id="playHint"><span>▶</span> Нажми, чтобы продолжить</div>
+        </div>
+      </div>
+
+      <div class="player-controls">
+        <div class="progress-row"><span class="timecode" id="currentTime">00:00</span><div class="progress-track" id="progressTrack" role="slider" tabindex="0" aria-label="Перемотка мультфильма" aria-valuemin="0" aria-valuemax="105" aria-valuenow="0"><div class="progress-fill" id="progressFill"></div><div class="progress-knob" id="progressKnob"></div><div class="chapter-ticks"><i style="left:14.3%"></i><i style="left:33.3%"></i><i style="left:55.2%"></i><i style="left:74.3%"></i></div></div><span class="timecode total">01:45</span></div>
+        <div class="controls-row">
+          <div class="control-group"><button class="control-button" id="prevScene" aria-label="Предыдущая сцена" title="Предыдущая сцена">⏮</button><button class="play-button" id="playPause" aria-label="Пауза">Ⅱ</button><button class="control-button" id="nextScene" aria-label="Следующая сцена" title="Следующая сцена">⏭</button><button class="control-button sound-button" id="soundToggle" aria-label="Включить звук" title="Включить звук">♫<span class="sound-slash"></span></button></div>
+          <div class="now-playing"><span class="equalizer" id="equalizer"><i></i><i></i><i></i><i></i></span><span><b id="nowTitle">Тёплый зимний вечер</b><small id="nowSubtitle">Сцена 1 из 5</small></span></div>
+          <button class="chapters-button" id="chaptersToggle">СЦЕНЫ <span>⌄</span></button>
+        </div>
+        <nav class="chapter-drawer" id="chapterDrawer" aria-label="Перейти к сцене">
+          <button data-time="0"><span>01</span><b>Дома в Сарыколе</b><small>00:00</small></button><button data-time="15"><span>02</span><b>Мир Minecraft</b><small>00:15</small></button><button data-time="35"><span>03</span><b>Шутка в Элморе</b><small>00:35</small></button><button data-time="58"><span>04</span><b>Поиски пульта</b><small>00:58</small></button><button data-time="78"><span>05</span><b>Снова дома</b><small>01:18</small></button>
+        </nav>
+      </div>
+    </section>
+
+    <footer class="footer-row"><span>СОЗДАНО С ЛЮБОВЬЮ <b>♡</b></span><span>НАЖМИ ♫, ЧТОБЫ ВКЛЮЧИТЬ МУЗЫКУ</span><span>САРЫКОЛЬ <i>✦</i> ЛЮБАЯ ВСЕЛЕННАЯ</span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
